@@ -1,0 +1,19 @@
+        <li data-tag="$tag" data-series="$series">
+          <div class="grid">
+            <div class="version"><svg aria-hidden="true"><use href="#file"/></svg><strong>$version</strong>$badge</div>
+            <time datetime="$date">$date</time>
+            <span class="size">$size MiB</span>
+            <div class="links">
+              <a class="notes" href="$release" aria-label="$version 更新说明">更新说明<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a class="download" href="$link" $attr aria-label="下载 $version APK"><svg aria-hidden="true"><use href="#download"/></svg>$action</a>
+            </div>
+            <details class="checksum">
+              <summary aria-label="查看 $version 的 SHA-256 校验值"><svg aria-hidden="true"><use href="#shield"/></svg>SHA-256</summary>
+              <div class="hash">
+                <div><b>$file</b> · $tag　<a href="$apk">GitHub 原始文件 ↗</a></div>
+                <code>$sha</code>
+                <button type="button" hidden aria-live="polite">复制校验值</button>
+              </div>
+            </details>
+          </div>
+        </li>
