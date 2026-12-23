@@ -1,0 +1,268 @@
+[
+  {
+    "tag": "v3.3.5",
+    "published": "2026-12-21T18:26:21Z",
+    "file": "HITA_v3.3.5.apk",
+    "bytes": 23168823,
+    "sha256": "b7726f2954bbca5539e548d8e386a1163dfa1c095b076905f8ae9b845a17bb83"
+  },
+  {
+    "tag": "v3.3.4",
+    "published": "2026-12-12T15:50:49Z",
+    "file": "HITA_v3.3.4.apk",
+    "bytes": 23080819,
+    "sha256": "d9724bb93cee7894f5bd9bb59c6d9dac3e6761870d73b80f4c005fa20443429e"
+  },
+  {
+    "tag": "v3.3.3",
+    "published": "2026-12-08T14:18:36Z",
+    "file": "HITA_v3.3.3.apk",
+    "bytes": 26765983,
+    "sha256": "a843a35d03b2ce7f066a135ee010142818e14cff7ebba55c54a9b745e25d04f2"
+  },
+  {
+    "tag": "v3.3.2",
+    "published": "2026-12-01T10:17:56Z",
+    "file": "HITA_v3.3.2.apk",
+    "bytes": 26695239,
+    "sha256": "0e5d2161f69bfc412029461f8ba80fd39489940d938170c350593e5eced803f4"
+  },
+  {
+    "tag": "v3.3.1",
+    "published": "2026-11-21T15:43:35Z",
+    "file": "HITA_v3.3.1.apk",
+    "bytes": 26548219,
+    "sha256": "7fe56f9f28bda0229652d1d126db9d6b6b3bcad5ee7ab5b5275b4391c13a75d4"
+  },
+  {
+    "tag": "v3.3.0",
+    "published": "2026-11-20T02:01:55Z",
+    "file": "HITA_v3.3.0.apk",
+    "bytes": 26497983,
+    "sha256": "31884f60232445c94463389672ed4014bdb36718b2c97b6ae1a3bd42b684d057"
+  },
+  {
+    "tag": "v3.2.0-release",
+    "published": "2026-11-12T03:30:16Z",
+    "file": "HITA_v3.2.0.apk",
+    "bytes": 25957094,
+    "sha256": "148238bf0c073b504678401d038203c838396d93fa010696c435c9006f313e9c"
+  },
+  {
+    "tag": "v3.1.2",
+    "published": "2026-10-31T01:43:43Z",
+    "file": "HITA_v3.1.2.apk",
+    "bytes": 31620796,
+    "sha256": "b59266776a83125f955ed7cfe32fc0ad8ee77bed052c68535e9ec8d1fc3c8d82"
+  },
+  {
+    "tag": "v3.1.1",
+    "published": "2026-10-20T11:44:22Z",
+    "file": "HITA_v3.1.1.apk",
+    "bytes": 31284093,
+    "sha256": "07b6d15fff1e5ba5719072634331a98de7251be75cb08395a67b0fcb90d2de9a"
+  },
+  {
+    "tag": "v3.1.0",
+    "published": "2026-10-17T08:47:27Z",
+    "file": "HITAv3.1.0.apk",
+    "bytes": 31281645,
+    "sha256": "6bfdf2e02ba2f79ee4296334d9e5d89fb3d008c40b4fd75cbd738060016870de"
+  },
+  {
+    "tag": "v3.0.3release",
+    "published": "2026-10-08T13:24:50Z",
+    "file": "HITA_v3.0.3.apk",
+    "bytes": 30935130,
+    "sha256": "ca164db8b860e0bacb4c261d7c9da07bb99b7062efe8f7cc2849ec0ed6c445df"
+  },
+  {
+    "tag": "v3.0.2",
+    "published": "2026-10-07T13:40:18Z",
+    "file": "HITA_v3.0.2.apk",
+    "bytes": 30935130,
+    "sha256": "17dfab6f08c75e879fca42d16a99669d96728491e7815db18372a1c95a979615"
+  },
+  {
+    "tag": "v3.0.0",
+    "published": "2026-09-30T10:17:38Z",
+    "file": "HITA_v3.0.0.apk",
+    "bytes": 30901650,
+    "sha256": "1bd5fccb904db69861f88375c327b29cf16335932dd63639e64c08ade22e6191"
+  },
+  {
+    "tag": "v2.7.1-release",
+    "published": "2026-09-03T06:38:48Z",
+    "file": "app-release.apk",
+    "bytes": 30571208,
+    "sha256": "58a68cc5482d6f221bd4755a0f20a48f294a6fbef52fe8200a4c49fbc7599d02"
+  },
+  {
+    "tag": "v2.6.5-release",
+    "published": "2026-09-01T09:16:55Z",
+    "file": "app-release.apk",
+    "bytes": 30571208,
+    "sha256": "a8a9c3cee657f061019bc1442454a32dca2d4cfbd2e7aec9136d1ebe229609c9"
+  },
+  {
+    "tag": "v2.6.4",
+    "published": "2026-08-28T15:10:08Z",
+    "file": "app-release.apk",
+    "bytes": 30571064,
+    "sha256": "690d1ea9573a77e820036cd885278e4b31eefbe30c4aaa94a6ad2b907c64dfd1"
+  },
+  {
+    "tag": "v2.6.2",
+    "published": "2026-08-27T05:35:57Z",
+    "file": "app-release.apk",
+    "bytes": 30571064,
+    "sha256": "a72b36beee4efb98ab8d9b13d17424015b5ef58f6671d7a4c45f96f66b232be3"
+  },
+  {
+    "tag": "v2.6.0",
+    "published": "2026-08-09T16:46:08Z",
+    "file": "HITA_Android-2.6.0-release.apk",
+    "bytes": 30571064,
+    "sha256": "fc12f7757f5f9db3fcec7f69485c08dd6f8e98060bceb6f1a6e5c8b9d94eb42f"
+  },
+  {
+    "tag": "v2.5.6-upstream.1",
+    "published": "2026-07-31T15:33:25Z",
+    "file": "HITA_v2.5.6.apk",
+    "bytes": 30554536,
+    "sha256": "f206627e083c01617c5d9ff6f188f12d03582da62c9a29effbc15d36b4cfa228"
+  },
+  {
+    "tag": "v2.5.5",
+    "published": "2026-07-31T11:42:36Z",
+    "file": "HITA.apk",
+    "bytes": 29949020,
+    "sha256": "f12a8cce2dd920da50e55ae69d3d56e2f0efaa87d5210f955cba0e6d22e7b982"
+  },
+  {
+    "tag": "v2.5.4",
+    "published": "2026-07-29T13:37:47Z",
+    "file": "HITA.apk",
+    "bytes": 29841176,
+    "sha256": "e382e770d8b77b2571f84c5cf042d01bd0ad29b7bfe94551b03e4248acf6b5c3"
+  },
+  {
+    "tag": "v2.5.3",
+    "published": "2026-07-29T04:08:57Z",
+    "file": "HITA.apk",
+    "bytes": 29824652,
+    "sha256": "c4ace56c6dd7f3b03a395c9f14956ea33b4c9095a2c636afdcfb7c74980e5f3a"
+  },
+  {
+    "tag": "v2.5.2",
+    "published": "2026-07-17T02:29:17Z",
+    "file": "HITA.apk",
+    "bytes": 24259309,
+    "sha256": "38066cbd73f8fc3e283185c4d03999a0fdd9b39345973f46fafe0bbf123cda13"
+  },
+  {
+    "tag": "v2.5.1",
+    "published": "2026-07-16T18:34:57Z",
+    "file": "HITA.apk",
+    "bytes": 24242909,
+    "sha256": "da36a1031bf1f22ecbe18dbd7085913d516cf5645ebeadd0fcf3474ebaf08743"
+  },
+  {
+    "tag": "v2.5.0new",
+    "published": "2026-07-15T05:08:30Z",
+    "file": "HITA.apk",
+    "bytes": 23963361,
+    "sha256": "94cc8caf38d5887c2fcfe886c1b9a163a90c80baabe0fa97c6ea99fc289c65a2"
+  },
+  {
+    "tag": "v2.4.1",
+    "published": "2026-06-08T19:20:18Z",
+    "file": "HITA.apk",
+    "bytes": 23938068,
+    "sha256": "fbc308d16260c0ce0adad9811dbac6104391964b9d8e42280234d1f29356a4ee"
+  },
+  {
+    "tag": "v2.4.0",
+    "published": "2026-06-01T13:59:07Z",
+    "file": "app-release.apk",
+    "bytes": 22717301,
+    "sha256": "dba660b1b05e23448ebe3c958c7b1c32fd442aa9b2a49d4301d08a369f0983fe"
+  },
+  {
+    "tag": "v2.3.2",
+    "published": "2026-05-31T13:45:11Z",
+    "file": "app-release.apk",
+    "bytes": 22705721,
+    "sha256": "65eb2b0ae67ffb27e4f92100ed07d30bb7ba8c4a0aec548e42667feb9498a7e4"
+  },
+  {
+    "tag": "v2.3.1",
+    "published": "2026-05-31T10:59:14Z",
+    "file": "app-release.apk",
+    "bytes": 22705141,
+    "sha256": "b96945425430e858045c832827c1954a625d89a18664bdf96f1a92a1125fcbba"
+  },
+  {
+    "tag": "v2.2.2",
+    "published": "2026-05-27T03:35:56Z",
+    "file": "app-release.apk",
+    "bytes": 18877355,
+    "sha256": "0a20f99336cfa2d4950f56698b0c6111a167934243d1a557c218db94784338fa"
+  },
+  {
+    "tag": "v2.2.1",
+    "published": "2026-05-25T09:00:17Z",
+    "file": "HITA.apk",
+    "bytes": 18835015,
+    "sha256": "dca35cc39a740b7c9acba61f0a46fadcdb1cf6baed935a5b8dc748ba3f90efe0"
+  },
+  {
+    "tag": "v2.2.0",
+    "published": "2026-05-24T04:44:42Z",
+    "file": "app-release.apk",
+    "bytes": 18869299,
+    "sha256": "7ad22d569ee2c14b9ae84d6004bde29a98329fcb4b20a17d22f4c1d890399979"
+  },
+  {
+    "tag": "v2.1.0",
+    "published": "2026-05-22T08:36:21Z",
+    "file": "app-release.apk",
+    "bytes": 18865711,
+    "sha256": "bdd49a5bde49cbdd02d2998382281b1896706249ca3a041081e6907d69024048"
+  },
+  {
+    "tag": "v2.0.13",
+    "published": "2026-05-22T06:47:41Z",
+    "file": "app-release.apk",
+    "bytes": 18864983,
+    "sha256": "5abf1a694fc289c7b11ccc208fb73dae54b095eca10ebd32bef02b019dc19ee7"
+  },
+  {
+    "tag": "v2.0.12",
+    "published": "2026-05-20T13:41:40Z",
+    "file": "app-release.apk",
+    "bytes": 18850826,
+    "sha256": "cc87782aa348b33564fdd83f2f6d510f1d4df4616dd5e4ebd24fc6315d6a9e1c"
+  },
+  {
+    "tag": "v2.0.11",
+    "published": "2026-05-19T16:28:35Z",
+    "file": "app-release.apk",
+    "bytes": 18853178,
+    "sha256": "bcd6ed709dc0beb17916ee7924258a32bda464eb94eafa3e86d95a94463c856a"
+  },
+  {
+    "tag": "v2.0.10",
+    "published": "2026-05-19T16:12:28Z",
+    "file": "app-release.apk",
+    "bytes": 18851458,
+    "sha256": "623f44ce4ecff0b3fef125a7d6a7053df12785da6f512f9fe2898bc14cd35747"
+  },
+  {
+    "tag": "v2.0.9",
+    "published": "2026-05-19T13:33:00Z",
+    "file": "app-release.apk",
+    "bytes": 18851238,
+    "sha256": "ef02bf7d2b1ec5d43d6440b8b954038e9dfcbcb869cdd0ca158a8e7fe0b2f0f4"
+  }
+]
